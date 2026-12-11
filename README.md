@@ -1,6 +1,6 @@
 # DR-MolGAN
 
-Core implementation for amine generation and property-based screening for CO2 capture: diversity-regularized MolGAN, independent random forests for absorption capacity and cyclic capacity, a viscosity GBDT, and pretrained pKaSolver inference.
+This repository provides the core code and pretrained models for generating and screening candidate amines for CO₂ capture. The workflow combines diversity-regularized MolGAN (DR-MolGAN) with structural and property-based screening. Independent random forest models predict absorption capacity and cyclic capacity for monoamine ranking, while pretrained pKaSolver inference and a gradient-boosted decision tree viscosity model support Pareto-based selection of polyamines with different basicity–viscosity trade-offs.
 
 
 ## Repository contents

@@ -1,18 +1,16 @@
 # DR-MolGAN
 
-Core implementation for amine generation and property-based screening for CO2 capture: diversity-regularized MolGAN, independent random forests for absorption capacity (Qa) and cyclic capacity (Qc), a viscosity GBDT, and pretrained pKaSolver inference.
+Core implementation for amine generation and property-based screening for CO2 capture: diversity-regularized MolGAN, independent random forests for absorption capacity and cyclic capacity, a viscosity GBDT, and pretrained pKaSolver inference.
 
 
 ## Repository contents
 
-| Path | Purpose |
+| Path | Contents |
 |---|---|
-| `main.py`, `solver.py`, `models.py`, `layers.py`, `utils.py`, `logger.py` | GAN training, generation, rewards and metrics |
-| `data_processing/` | Original 114 amines, graph dataset preparation and SA fragment scores |
-| `property_models/capacity/` | Qa/Qc RF models, descriptors and preprocessing |
-| `property_models/viscosity/` | Viscosity GBDT, descriptors, site pKa and Pareto selection |
-| `property_models/pka/` | pKa inference interfaces |
-| `property_models/pkasolver/` | Third-party pKaSolver inference code and 25 pretrained models |
-| `pretrained/` | Selected GAN, RF and GBDT weights and feature metadata |
-| `structural_screening/`, `sustainability_screening/` | Structural rules and screening of supplied OPERA predictions |
-| `data/generated_5000/` | Supplied generated molecule table |
+| Root Python scripts | DR-MolGAN training, generation, and evaluation |
+| `data_processing/` | Training data and graph preparation |
+| `property_models/` | Qa/Qc random forests, viscosity GBDT, pKaSolver inference, and Pareto selection |
+| `pretrained/` | Trained model weights and feature metadata |
+| `structural_screening/` | Structural filtering |
+| `sustainability_screening/` | Screening using supplied OPERA predictions |
+| `data/generated_5000/` | 5,000 generated molecular structures |

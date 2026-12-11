@@ -13,4 +13,4 @@ Core implementation for amine generation and property-based screening for CO2 ca
 | `pretrained/` | Trained model weights and feature metadata |
 | `structural_screening/` | Structural filtering |
 | `sustainability_screening/` | Screening using supplied OPERA predictions |
-| `data/generated_5000/` | 5,000 generated molecular structures |
+| `data/` | 5,000 generated molecular structures |

@@ -127,19 +127,7 @@ def main():
         'counts': counts}
     (OUT / 'screening_config.json').write_text(json.dumps(config, indent=2), encoding='utf-8')
     (OUT / 'README.md').write_text(
-        '# Threshold filtering\n\n'
-        'Remove a molecule if LogWS is at or below its threshold OR CATMoS LD50 is at or below its '
-        'threshold. Equality fails both the LogWS and LD50 rules. CATMoS refers '
-        'to CATMoS_LD50_pred (mg/kg). Reject if either AD_index_WS or AD_index_CATMoS '
-        'is below AD_THRESHOLD; equality passes. '
-        'Rows are counted without deduplication. Missing/nonfinite screening values '
-        'raise an error rather than being silently retained.\n\n'
-        'Individual rule counts overlap. The mutually exclusive plot separates both-rule '
-        'property failures, additional AD removals, and final retained rows. Property '
-        'failures may also fail AD; the per-rule flags preserve all reasons. The sequential '
-        'plot applies LogWS, CATMoS, then AD. Each step reports only additional removals. '
-        'These are the requested numerical filters, '
-        'not a validated environmental safety classification.\n', encoding='utf-8')
+        '# Threshold filtering\n\n'encoding='utf-8')
     print(summary.to_string(index=False))
     print(f'Outputs saved to: {OUT}')
 

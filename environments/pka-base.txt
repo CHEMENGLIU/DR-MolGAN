@@ -1,0 +1,9 @@
+# Observed local pKa versions. Install torch/PyG separately; see README.md.
+numpy==1.26.4
+pandas==1.5.3
+scipy==1.11.4
+scikit-learn==1.6.1
+joblib==1.5.3
+rdkit==2022.9.5
+tqdm==4.70.0
+matplotlib==3.9.4

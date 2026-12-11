@@ -1,0 +1,10 @@
+# Model-metadata-compatible baseline; fresh installation not verified.
+numpy==1.26.4
+pandas==1.5.3
+scikit-learn==1.6.1
+scipy==1.11.4
+joblib==1.5.3
+rdkit==2025.9.2
+matplotlib==3.9.4
+seaborn==0.13.2
+openpyxl==3.1.5

@@ -1,0 +1,6 @@
+# Observed GAN_LIU development versions; fresh installation not verified.
+numpy==1.26.4
+torch==2.11.0
+rdkit==2026.3.1
+tensorboard==2.20.0
+Pillow
